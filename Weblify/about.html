@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Weblify</title>
+  <meta name="description" content="About Weblify — we build premium, dark-futuristic websites for local businesses. Meet the team and our process." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary:   '#E11D48',
+            secondary: '#1E3A8A',
+            accent:    '#60A5FA',
+          },
+          fontFamily: {
+            display: ['"Space Grotesk"', 'sans-serif'],
+            body:    ['Inter', 'sans-serif'],
+            accent:  ['Poppins', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="antialiased">
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<!-- ══ NAVBAR ══ -->
+<header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+  <nav class="max-w-7xl mx-auto px-5 lg:px-8 h-[72px] flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 no-underline group">
+      <div class="w-9 h-9 rounded-xl flex items-center justify-center" style="background:linear-gradient(135deg,#E11D48,#b81438);">
+        <span class="text-white font-display font-bold text-base leading-none">W</span>
+      </div>
+      <span class="font-display font-semibold text-xl text-white tracking-tight group-hover:text-primary transition-colors">Weblify</span>
+    </a>
+
+    <div class="hidden md:flex items-center gap-8">
+      <a href="index.html#home"   class="nav-link text-white/70 font-body text-sm font-medium hover:text-white transition-colors no-underline">Home</a>
+      <a href="services.html"     class="nav-link text-white/70 font-body text-sm font-medium hover:text-white transition-colors no-underline">Services</a>
+      <a href="projects.html"     class="nav-link text-white/70 font-body text-sm font-medium hover:text-white transition-colors no-underline">Projects</a>
+      <a href="about.html"        class="nav-link text-white/70 font-body text-sm font-medium hover:text-white transition-colors no-underline">About</a>
+      <a href="contact.html"      class="nav-link text-white/70 font-body text-sm font-medium hover:text-white transition-colors no-underline">Contact</a>
+    </div>
+
+    <div class="hidden md:flex items-center gap-4">
+      <a href="contact.html" class="btn-primary inline-block no-underline text-sm tracking-wide">Get Started</a>
+    </div>
+
+    <button id="menu-toggle" class="md:hidden text-white p-2 rounded-lg glass" aria-label="Toggle Menu" aria-expanded="false">
+      <svg width="22" height="22" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line id="h1" x1="4" y1="6"   x2="18" y2="6"/>
+        <line id="h2" x1="4" y1="11"  x2="18" y2="11"/>
+        <line id="h3" x1="4" y1="16"  x2="18" y2="16"/>
+      </svg>
+    </button>
+  </nav>
+
+  <div id="mobile-menu" class="closed md:hidden absolute top-full left-0 right-0 glass-strong px-6 py-6 flex flex-col gap-4">
+    <a href="index.html"     class="text-white/80 font-body font-medium no-underline py-1 block" onclick="closeMobile()">Home</a>
+    <a href="services.html"  class="text-white/80 font-body font-medium no-underline py-1 block" onclick="closeMobile()">Services</a>
+    <a href="projects.html"  class="text-white/80 font-body font-medium no-underline py-1 block" onclick="closeMobile()">Projects</a>
+    <a href="about.html"     class="text-white/80 font-body font-medium no-underline py-1 block" onclick="closeMobile()">About</a>
+    <a href="contact.html"   class="text-white/80 font-body font-medium no-underline py-1 block" onclick="closeMobile()">Contact</a>
+    <a href="contact.html"   class="btn-primary text-center no-underline text-sm" onclick="closeMobile()">Get Started</a>
+  </div>
+</header>
+
+
+<!-- ══ PAGE HERO ══ -->
+<section class="page-hero">
+  <div class="bg-grid"></div>
+  <div class="glow-orb orb-1 anim-float-2 absolute" style="top:12%;left:14%;"></div>
+  <div class="glow-orb orb-3 anim-float-1 absolute" style="top:60%;right:-30px;opacity:0.7;"></div>
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 relative z-10 w-full pt-24 pb-16">
+    <div class="section-tag mb-5 reveal" style="background:rgba(225,29,72,0.12);border-color:rgba(225,29,72,0.3);color:#fca5a5;">
+      <svg width="8" height="8"><circle cx="4" cy="4" r="4" fill="#E11D48"/></svg>
+      About Weblify
+    </div>
+    <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-6xl text-white leading-tight mb-5 reveal reveal-d1">
+      We build websites<br>that <span class="gradient-text">stick.</span>
+    </h1>
+    <p class="font-body text-white/60 text-base sm:text-lg max-w-xl reveal reveal-d2">
+      Premium, conversion-focused websites for local businesses who demand sophistication and measurable results.
+    </p>
+  </div>
+</section>
+
+
+
+<!-- ══ MAIN CONTENT ══ -->
+<main id="main-content">
+
+
+<!-- ══════════════ COMPANY STORY ══════════════ -->
+<section id="company-story" class="relative py-24 lg:py-32 overflow-hidden">
+  <div class="bg-grid" style="opacity:0.3;position:absolute;inset:0;"></div>
+  <div class="glow-orb orb-4 anim-float-4 absolute" style="bottom:-60px;right:-60px;opacity:0.15;"></div>
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+      <!-- LEFT: narrative text -->
+      <div class="space-y-8 reveal">
+        <div class="section-tag mb-3">
+          <svg width="8" height="8"><circle cx="4" cy="4" r="4" fill="#E11D48"/></svg>
+          Our Story
+        </div>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white leading-tight">
+          Born from a <span class="gradient-text">frustration</span>
+        </h2>
+        <p class="font-body text-white/55 text-base sm:text-lg leading-relaxed">
+          We started Weblify in 2022 because we were sick of the old way: agencies burning ₹2 lakhs for a bland, template website that was slow, unreadable on mobile, and impossible to edit.
+        </p>
+        <p class="font-body text-white/55 text-base sm:text-lg leading-relaxed">
+          We believe local businesses — the restaurant owners, the gym founders, the café dreamers — deserve the same Awwwards-calibre craft that mega-brands take for granted.
+        </p>
+
+        <blockquote class="glass rounded-2xl p-7 border-l-2 border-primary relative">
+          <div class="absolute -top-3 -left-1 font-display font-bold text-6xl text-primary/30 leading-none">"</div>
+          <p class="font-display font-semibold text-white text-lg sm:text-xl leading-relaxed mb-3">
+            Our mission is simple: give every local business a website they are genuinely proud to share.
+          </p>
+          <cite class="font-accent text-white/45 text-sm not-italic">— Founders, Weblify Studio</cite>
+        </blockquote>
+      </div>
+
+      <!-- RIGHT: design philosophy quote card -->
+      <div class="reveal">
+        <div class="glass rounded-2xl p-8 lg:p-10 glow-border">
+          <div class="section-tag mb-6" style="background:rgba(30,58,138,0.14);border-color:rgba(96,165,250,0.3);color:#93c5fd;">
+            <svg width="8" height="8"><circle cx="4" cy="4" r="4" fill="#60A5FA"/></svg>
+            Design Philosophy
+          </div>
+          <ul class="space-y-6">
+            <li class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl flex-shrink-0 flex items-center justify-center mt-0.5"
+                   style="background:rgba(225,29,72,0.15);border:1px solid rgba(225,29,72,0.3);">
+                <svg width="20" height="20" fill="none" stroke="#E11D48" stroke-width="2" stroke-linecap="round"><path d="M6 12l4 4 8-8"/></svg>
+              </div>
+              <div>
+                <h4 class="font-display font-semibold text-white mb-1">Every pixel has a purpose</h4>
+                <p class="font-body text-white/50 text-sm">No decoration without reason. Every visual element should guide the reader toward a clear action.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl flex-shrink-0 flex items-center justify-center mt-0.5"
+                   style="background:rgba(96,165,250,0.12);border:1px solid rgba(96,165,250,0.3);">
+                <svg width="20" height="20" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </div>
+              <div>
+                <h4 class="font-display font-semibold text-white mb-1">Speed is a feature</h4>
+                <p class="font-body text-white/50 text-sm">A slow site drives customers away before your copy even loads. We build every site with performance budgets baked in.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl flex-shrink-0 flex items-center justify-center mt-0.5"
+                   style="background:rgba(30,58,138,0.22);border:1px solid rgba(30,58,138,0.4);">
+                <svg width="20" height="20" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M10 7v3l2 1"/></svg>
+              </div>
+              <div>
+                <h4 class="font-display font-semibold text-white mb-1">Your brand, your control</h4>
+                <p class="font-body text-white/50 text-sm">You own everything we build — code, assets, and credentials. No catch-ups, no licensing holds, no hidden terms.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl flex-shrink-0 flex items-center justify-center mt-0.5"
+                   style="background:rgba(225,29,72,0.12);border:1px solid rgba(225,29,72,0.3);">
+                <svg width="20" height="20" fill="none" stroke="#E11D48" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+              </div>
+              <div>
+                <h4 class="font-display font-semibold text-white mb-1">Communication first</h4>
+                <p class="font-body text-white/50 text-sm">We reply within 24 hours, share weekly builds, and never use jargon to skip around a problem you don't understand.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════ TIMELINE ══════════════ -->
+<section id="journey" class="relative py-24 lg:py-32 overflow-hidden">
+  <div class="bg-grid" style="opacity:0.18;"></div>
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 relative z-10">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <div class="section-tag mb-5 mx-auto flex justify-center">
+        <svg width="8" height="8"><circle cx="4" cy="4" r="4" fill="#E11D48"/></svg>
+        Our Journey
+      </div>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white mt-2 mb-5 reveal reveal-d1">
+        The road so <span class="gradient-text">far</span>
+      </h2>
+      <p class="font-body text-white/55 text-base sm:text-lg reveal reveal-d2">
+        From a two-person studio to an award-recognised team — here's the story.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-x-12 gap-y-2">
+
+      <div class="timeline-card reveal">
+        <div class="timeline-year">2022 — Q3</div>
+        <div class="timeline-title">Founded as Weblify</div>
+        <div class="timeline-desc">
+          Launched with a simple mission: deliver world-class web design to local businesses at accessible prices.
+        </div>
+      </div>
+
+      <div class="timeline-card reveal">
+        <div class="timeline-year">2023 — Q1</div>
+        <div class="timeline-title">First 10 paying clients</div>
+        <div class="timeline-desc">
+          Hit the milestone of 10 live websites — all restaurant & café builds. Average 4.9 client rating from day one.
+        </div>
+      </div>
+
+      <div class="timeline-card reveal">
+        <div class="timeline-year">2023 — Q3</div>
+        <div class="timeline-title">QR Menu Systems launched</div>
+        <div class="timeline-desc">
+          Built and deployed our proprietary QR menu platform — now used by 8+ café clients across two countries.
+        </div>
+      </div>
+
+      <div class="timeline-card reveal">
+        <div class="timeline-year">2024 — Q2</div>
+        <div class="timeline-title">AI Automations offering</div>
+        <div class="timeline-desc">
+          Expanded services to cover AI chatbots, smart appointment flows, and WhatsApp automation for SMBs.
+        </div>
+      </div>
+
+      <div class="timeline-card reveal">
+        <div class="timeline-year">2024 — Q4</div>
+        <div class="timeline-title">20+ projects delivered</div>
+        <div class="timeline-desc">
+          Crossed 20+ completed projects. 95% client retention. Consistent 24-hour response time maintained.
+        </div>
+      </div>
+
+      <div class="timeline-card reveal">
+        <div class="timeline-year">2025</div>
+        <div class="timeline-title">Next.js &amp; Headless CMS stack</div>
+        <div class="timeline-desc">
+          Migrated all active sites to Next.js. Introduced content-editable CMS dashboards for all ongoing clients.
+        </div>
+      </div>
+
+      <div class="timeline-card md:col-span-2 lg:col-span-2 reveal">
+        <div class="timeline-year">Building now</div>
+        <div class="timeline-title">Wider than ever — and just getting started</div>
+        <div class="timeline-desc">
+          2026 brings our most ambitious vision yet: building a fully managed web-ops platform for local businesses — from host to analytics to booking in one integrated dashboard.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ ABOUT FULL ══ -->
+<section id="about-full" class="relative py-24 lg:py-32 overflow-hidden">
+  <div class="bg-grid" style="opacity:0.3;position:absolute;inset:0;"></div>
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+      <!-- LEFT content -->
+      <div class="space-y-7 reveal">
+        <div class="section-tag mb-3">
+          <svg width="8" height="8"><circle cx="4" cy="4" r="4" fill="#E11D48"/></svg>
+          What We Believe
+        </div>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white leading-tight">
+          We architect digital<br>experiences that
+          <span class="gradient-text">inspire action</span>
+        </h2>
+        <p class="font-body text-white/55 text-base sm:text-lg">
+          Weblify was founded on a simple principle: local businesses deserve the same world-class web design that fortune-500 companies take for granted.
+        </p>
+        <p class="font-body text-white/55 text-base sm:text-lg">
+          We bring the same Awwwards-calibre craft to every project — from micro-brochure sites to complex booking platforms — always focusing on what matters most: getting customers through the door, online or offline.
+        </p>
+
+        <div class="flex flex-wrap gap-3 pt-2">
+          <span class="stack-pill">React</span>
+          <span class="stack-pill">TypeScript</span>
+          <span class="stack-pill">Tailwind CSS</span>
+          <span class="stack-pill">Framer Motion</span>
+          <span class="stack-pill">Next.js</span>
+          <span class="stack-pill">SEO</span>
+        </div>
+
+        <div>
+          <a href="contact.html" class="btn-primary no-underline inline-block">Work With Us &rarr;</a>
+        </div>
+      </div>
+
+      <!-- RIGHT stats -->
+      <div class="relative grid grid-cols-2 gap-4">
+        <div class="badge-stat rounded-2xl p-7 col-span-2 sm:col-span-2 stat-float reveal reveal-d1 glow-border">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center" style="background:rgba(225,29,72,0.18);border:1px solid rgba(225,29,72,0.3);">
+              <svg width="24" height="24" fill="none" stroke="#E11D48" stroke-width="2"><path d="M6 20V10l6-5 6 5v10M9 20v-6h6v6"/></svg>
+            </div>
+            <div>
+              <div class="font-display font-bold text-3xl text-white">20+</div>
+              <div class="font-body text-white/50 text-sm">Projects Delivered</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="badge-stat rounded-2xl p-7 stat-float stat-float-d2 reveal reveal-d2 glow-border">
+          <div class="w-10 h-10 rounded-xl flex items-center justify-center mb-3" style="background:rgba(96,165,250,0.15);border:1px solid rgba(96,165,250,0.3);">
+            <svg width="20" height="20" fill="none" stroke="#60A5FA" stroke-width="2"><path d="M10 2l2.5 5 5.5.8-4 3.9 0.9 5.3-4.9-2.6-4.9 2.6 0.9-5.3-4-3.9 5.5-.8z"/></svg>
+          </div>
+          <div class="font-display font-bold text-3xl text-white mb-1">4.9</div>
+          <div class="font-body text-white/50 text-sm">Avg Client Rating</div>
+        </div>
+
+        <div class="badge-stat rounded-2xl p-7 stat-float stat-float-d3 reveal reveal-d3 glow-border">
+          <div class="w-10 h-10 rounded-xl flex items-center justify-center mb-3" style="background:rgba(30,58,138,0.25);border:1px solid rgba(30,58,138,0.45);">
+            <svg width="20" height="20" fill="none" stroke="#60A5FA" stroke-width="2"><circle cx="10" cy="10" r="8"/><path d="M10 6v4l3 2"/></svg>
+          </div>
+          <div class="font-display font-bold text-3xl text-white mb-1">24h</div>
+          <div class="font-body text-white/50 text-sm">Avg Response Time</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ FINAL CTA ══ -->
+<section class="relative py-24 overflow-hidden">
+  <div class="absolute inset-0" style="background:linear-gradient(180deg,transparent 0%,rgba(225,29,72,0.06) 50%,transparent 100%);"></div>
+  <div class="glow-orb orb-1 anim-float-3 absolute" style="top:50%;left:50%;transform:translate(-50%,-50%);width:500px;height:500px;opacity:0.12;"></div>
+
+  <div class="max-w-4xl mx-auto px-5 text-center relative z-10">
+    <h2 class="font-display font-bold text-3xl sm:text-4xl text-white leading-tight mb-5 reveal">
+      Want to know more <span class="gradient-text">about us?</span>
+    </h2>
+    <p class="font-body text-white/55 text-base sm:text-lg max-w-xl mx-auto mb-9 reveal reveal-d1">
+      Our portfolio + testimonials say more than we can — see our work or get in touch directly.
+    </p>
+    <div class="flex gap-4 justify-center reveal reveal-d2 flex-wrap">
+      <a href="projects.html" class="btn-primary no-underline inline-block text-base px-10 py-4">View Our Work</a>
+      <a href="contact.html"  class="glass px-10 py-4 rounded-xl no-underline text-white/80 font-body text-sm font-medium hover:text-white transition-colors">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ FOOTER ══ -->
+<footer class="relative pt-14 pb-8" style="border-top:1px solid rgba(225,29,72,0.2);background:linear-gradient(180deg,rgba(225,29,72,0.04),rgba(10,10,10,1));">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="absolute -top-px left-0 right-0 h-px" style="background:linear-gradient(90deg,transparent,rgba(225,29,72,0.35),rgba(96,165,250,0.35),transparent);"></div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-14">
+      <div class="lg:col-span-1">
+        <a href="index.html" class="flex items-center gap-2 no-underline mb-4">
+          <div class="w-9 h-9 rounded-xl flex items-center justify-center" style="background:linear-gradient(135deg,#E11D48,#b81438);">
+            <span class="text-white font-display font-bold text-base">W</span>
+          </div>
+          <span class="font-display font-semibold text-xl text-white tracking-tight">Weblify</span>
+        </a>
+        <p class="font-body text-white/45 text-sm leading-relaxed mb-6 max-w-xs">
+          We build websites that stick — premium, dark-futuristic web experiences for local businesses.
+        </p>
+        <div class="flex gap-3">
+          <a href="#" class="w-9 h-9 glass rounded-lg flex items-center justify-center hover:scale-110 transition-transform no-underline" aria-label="Twitter"><svg width="16" height="16" fill="white" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" class="w-9 h-9 glass rounded-lg flex items-center justify-center hover:scale-110 transition-transform no-underline" aria-label="Instagram"><svg width="16" height="16" fill="white" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+          <a href="#" class="w-9 h-9 glass rounded-lg flex items-center justify-center hover:scale-110 transition-transform no-underline" aria-label="LinkedIn"><svg width="16" height="16" fill="white" viewBox="0 0 24 24"><path d="M17.9 17.39c-.28-.14-1.61-.795-1.85-1.78-.24-1.003-.09-2.333.69-3.317 1.783-2.296 5.21-2.118 6.298-1.184.22.2.442.407.66.61-.706-.144-1.722-.207-2.744-.124.117.67.18 1.379.183 2.09 0 5.86-3.17 9.21-8.21 9.21-1.6 0-3.125-.278-4.622-.805-1.39.01-2.73-.045-4.02-1.317C5.77 15.747 5 13.903 5 12.77c0-1.75.828-3.586 2.104-4.696-.298-.154-.662-.395-1.088-.84 0 0-.936.283-2.816 1.426-.862-.173-1.777-.426-2.568-.812-.023-.05-.043-.103-.063-.157.122-.73.438-1.435.927-2.058.4-.513.941-1.007 1.767-1.52.24-.15.497-.29.767-.415-.271.875-.84 1.578-1.725 2.217 0 0-.713.149-1.416.295a5.6 5.6 0 00-.42-1.87c0 0 .47.06.93.06 2.187 0 4.418-1.017 5.69-3.23 1.042-1.71 0.69-4.382 0.03-6.08-.065-.159-.136-.317-.213-.473-.515-.242-1.054-.434-1.62-.574.46 1.132 1.186 2.194 2.232 3.026-.093.031-.19.062-.283.087.122.438.275.84.457 1.205.252.473.523.932.817 1.374a2.93 2.93 0 01-2.85-1.28c-.318-.48-.618-.983-.907-1.51.38.028.777.043 1.188.037.68.212 1.322.357 1.93.434 3.345-.533 6.303-3.566 6.303-7.415 0-.146-.006-.292-.021-.437-.736-.723-1.712-1.128-2.8-1.128-1.828 0-3.594 1.004-4.562 2.638-1.926 2.97-5.23 2.876-6.64.237a3.56 3.56 0 00-1.677-4.38c-.637.223-1.258.585-1.847 1.075C2.35 6.87 1.7 8.076 1.7 9.37c0 2.611 2.67 4.622 5.897 4.73z"/></svg></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-display font-semibold text-white text-sm uppercase tracking-widest mb-5">Quick Links</h4>
+        <ul class="space-y-3">
+          <li><a href="index.html"    class="font-body text-white/45 text-sm no-underline hover:text-white transition-colors">Home</a></li>
+          <li><a href="services.html" class="font-body text-white/45 text-sm no-underline hover:text-white transition-colors">Services</a></li>
+          <li><a href="projects.html" class="font-body text-white/45 text-sm no-underline hover:text-white transition-colors">Projects</a></li>
+          <li><a href="about.html"    class="font-body text-white/45 text-sm no-underline hover:text-white transition-colors">About</a></li>
+          <li><a href="contact.html"  class="font-body text-white/45 text-sm no-underline hover:text-white transition-colors">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display font-semibold text-white text-sm uppercase tracking-widest mb-5">Services</h4>
+        <ul class="space-y-3">
+          <li><a href="services.html" class="font-body text-white/45 text-sm no-underline hover:text-white transition-colors">Web Development</a></li>
+          <li><a href="services.html" class="font-body text-white/45 text-sm no-underline hover:text-white transition-colors">QR Menus</a></li>
+          <li><a href="services.html" class="font-body text-white/45 text-sm no-underline hover:text-white transition-colors">AI Automations</a></li>
+          <li><a href="services.html" class="font-body text-white/45 text-sm no-underline hover:text-white transition-colors">SEO Optimization</a></li>
+          <li><a href="services.html" class="font-body text-white/45 text-sm no-underline hover:text-white transition-colors">Brand Identity</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display font-semibold text-white text-sm uppercase tracking-widest mb-5">Legal</h4>
+        <ul class="space-y-3">
+          <li><a href="#" class="font-body text-white/45 text-sm no-underline hover:text-white transition-colors">Privacy Policy</a></li>
+          <li><a href="#" class="font-body text-white/45 text-sm no-underline hover:text-white transition-colors">Terms of Service</a></li>
+          <li><a href="#" class="font-body text-white/45 text-sm no-underline hover:text-white transition-colors">Cookie Policy</a></li>
+        </ul>
+        <p class="font-body text-white/30 text-xs mt-7">&copy; 2026 Weblify Studio. All rights reserved.</p>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
